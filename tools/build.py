@@ -103,16 +103,21 @@ PROJECTS = [
         "body": {
             "en": ["Two recurrent networks (reservoirs), inspired by the matrix and striosome compartments of the "
                    "striatum, predict each other's activity. Coupled this way, they generate complex continuous "
-                   "patterns with dynamics similar to those observed in the brain. I am now extending the model to "
-                   "the motor control of simulated bodies in MuJoCo."],
+                   "patterns with dynamics similar to those observed in the brain, including the chunk-related "
+                   "activity we recorded in the striatum of mice on the step-wheel.",
+                   "Ongoing: a robotics spin-off uses the dual reservoir as a controller for rhythmic locomotion of "
+                   "a simulated body on the step-wheel in MuJoCo, compared with deep reinforcement learning controllers "
+                   "(PPO, SAC, recurrent PPO) under the same training budget."],
             "ja": ["線条体のマトリックスとストリオソームに着想を得た2つのリカレントネットワーク（リザバー）が、"
                    "互いの活動を予測し合うモデルです。この結合によって、脳で観察されるものに近い複雑で連続的な"
-                   "パターンが生まれます。現在、MuJoCoの物理シミュレーション上での身体の運動制御に拡張しています。"],
+                   "パターンが生まれ、ステップホイール上のマウスの線条体で記録したチャンクに関わる活動も再現します。",
+                   "進行中：ロボティクスへの展開として、このデュアル・リザバーを制御器に使い、MuJoCo上でステップホイールを"
+                   "走る身体のリズミックな歩行を制御しています。同じ学習量で深層強化学習の制御器（PPO、SAC、リカレントPPO）"
+                   "と比較しています。"],
         },
         "cites": [
             ("A dual reservoir computing framework modeling complex continuous dynamic patterns through two "
-             "interconnected artificial neural network clusters", "K Hirokane et al.", None, "inprep",
-             [("code", "https://github.com/Ume-Chika/ReservoirComputing")]),
+             "interconnected artificial neural network clusters", "K Hirokane et al.", None, "inprep", []),
         ],
     },
     {
@@ -123,13 +128,17 @@ PROJECTS = [
             "en": ["We identified parallel striosomal direct (D1) and indirect (D2) pathways that target dopamine "
                    "neurons, extending the classic direct-indirect model of the basal ganglia. Related work shows "
                    "that striatal astrocytes shape dopamine dynamics and behavioral state transitions.",
-                   "Ongoing: simultaneous Neuropixels and dopamine-sensor recordings across the striatum in mice "
-                   "performing a four-corner reward-seeking task, analyzed with latent dynamical models."],
+                   "Ongoing: simultaneous Neuropixels 2.0 and dopamine-sensor (GRAB-DA) recordings in the striatum of "
+                   "freely moving mice, aligned on one clock with pose tracking and behavioral syllables "
+                   "(keypoint-MoSeq) and analyzed with latent dynamical models. In parallel, biophysical NEURON "
+                   "models compare how bursts in striosomal and matrix neurons reach dopamine neurons."],
             "ja": ["ストリオソームからドーパミンニューロンへ向かう、直接路（D1）と間接路（D2）の並列な経路を同定しました。"
                    "大脳基底核の古典的な直接路・間接路モデルを拡張する結果です。関連研究では、線条体のアストロサイトが"
                    "ドーパミンのダイナミクスと行動状態の切り替えに関わることを示しました。",
-                   "進行中：四隅に報酬ポートのある課題を行うマウスで、線条体全域からNeuropixelsとドーパミンセンサーを"
-                   "同時に記録し、潜在力学モデルで解析しています。"],
+                   "進行中：自由行動中のマウスの線条体から、Neuropixels 2.0とドーパミンセンサー（GRAB-DA）を同時に記録し、"
+                   "姿勢推定と行動シラブル（keypoint-MoSeq）と同じ時間軸で揃えて、潜在力学モデルで解析しています。"
+                   "並行して、ストリオソームとマトリックスのニューロンのバーストがドーパミンニューロンにどう届くかを、"
+                   "NEURONの生物物理モデルで比較しています。"],
         },
         "cites": [
             ("Striosomes control dopamine via dual pathways paralleling canonical basal ganglia circuits",
@@ -150,15 +159,20 @@ PROJECTS = [
             "en": ["A neural network built from horizontally tiled cortico-basal ganglia modules. Architectural "
                    "differences between the pathways compute the temporal-difference error, and the network learns "
                    "maze and control tasks such as CartPole. In an extended version, minimizing the deviation of "
-                   "SNr activity lets one circuit learn multiple contexts."],
+                   "SNr activity lets one circuit learn multiple contexts.",
+                   "Ongoing: a biophysical NEURON model of SNr neurons tests when this learning rule still works, "
+                   "for example when chloride extrusion by KCC2 is reduced, and what it predicts for massed versus "
+                   "spaced training."],
             "ja": ["皮質-大脳基底核のモジュールを横に敷き詰めたニューラルネットワークです。経路間の構造の違いが"
                    "TD誤差を計算し、迷路課題やCartPoleなどの制御課題を学習します。拡張版では、黒質網様部（SNr）の"
-                   "活動のずれを最小化することで、1つの回路が複数の文脈を学習できることを示しました。"],
+                   "活動のずれを最小化することで、1つの回路が複数の文脈を学習できることを示しました。",
+                   "進行中：黒質網様部ニューロンのNEURON生物物理モデルで、この学習則がどんな条件で働き続けるか"
+                   "（たとえばKCC2による塩化物の汲み出しが低下したとき）と、集中学習と分散学習で何が予測されるかを調べています。"],
         },
         "cites": [
             ("Horizontally tiled network of cortico-basal ganglia-like modules performs reinforcement learning",
              "K Hirokane et al.", "Scientific Reports", "2026",
-             [("pdf", "Paper/Hirokane_SciRep_2026.pdf"), ("code", GH + "TileNet")]),
+             [("pdf", "Paper/Hirokane_SciRep_2026.pdf")]),
             ("SNr activity deviation minimization enables multi-context reinforcement learning in a cortico-basal "
              "ganglia circuit", "K Hirokane et al.", "Neuroscience 2026 (SfN)", "2026", []),
         ],
@@ -182,7 +196,7 @@ PROJECTS = [
         "cites": [
             ("Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity",
              "K Hirokane, R Ueno, T Kitsukawa", "NeurIPS", "2026",
-             [("pdf", "Paper/Hirokane_LoopAlignment_2026.pdf"), ("code", GH + "LoopAlignment")]),
+             [("pdf", "Paper/Hirokane_LoopAlignment_2026.pdf")]),
         ],
     },
 ]
@@ -251,6 +265,28 @@ AWARDS = {
 
 # ---------------- Others (side quests) ----------------
 OTHERS = [
+    {"cat": {"en": "Research side quests", "ja": "研究のサイドクエスト"}, "items": [
+        {"name": "Neuron Identity Conditioning (NIC)", "url": None,
+         "tags": ["neural foundation model", "BrainWideBench", "Slurm"],
+         "en": "A model for the IBL BrainWideBench, a public benchmark for pretraining on Neuropixels recordings "
+               "from hundreds of mice and transferring to new animals. Current models cannot represent neurons from "
+               "an unseen animal without per-session calibration, and models that decode behavior fail at telling "
+               "brain regions apart. NIC conditions the model on each neuron's identity to address both.",
+         "ja": "数百匹のマウスのNeuropixels記録で事前学習し、未知の個体へ転移させる公開ベンチマーク"
+               "「IBL BrainWideBench」への提出モデルです。既存モデルは、未知の個体のニューロンをセッションごとの"
+               "較正なしには表現できず、行動の解読が得意なモデルは脳領域の識別に失敗します。NICはニューロンの"
+               "同一性で条件づけることで、この両方に取り組みます。"},
+        {"name": "Visual prosthesis, in silico", "url": None,
+         "tags": ["BCI", "NEURON", "FEM"],
+         "en": "An end-to-end simulation of a cortical visual prosthesis: electric fields from microelectrodes, "
+               "multicompartment neuron models, population recruitment, phosphene rendering, image-encoding strategies "
+               "and simulated letter acuity. It turns biophysics into engineering requirements such as charge per "
+               "phase, channel count, eye-tracker latency and recalibration after electrode drift.",
+         "ja": "大脳皮質への視覚プロテーゼを端から端までシミュレーションするパイプラインです。微小電極がつくる電場、"
+               "多コンパートメントのニューロンモデル、集団の動員、眼内閃光（フォスフェン）の描画、画像の符号化方式、"
+               "文字の視力までをつなぎ、1相あたりの電荷、チャネル数、視線計測の遅延、電極のずれに対する再較正といった"
+               "製品の設計要件を導きます。"},
+    ]},
     {"cat": {"en": "Research software", "ja": "研究用ソフトウェア"}, "items": [
         {"name": "MiceType", "url": None, "tags": ["Python", "statistics"],
          "en": "Audits mouse datasets for \"silent\" variables such as substrain, age, sex, cohort, rig and experimenter. "

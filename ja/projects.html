@@ -41,8 +41,9 @@
                     <div class="project-content">
                         <div class="project-image"><img src="../images/dual_reservoir.png" alt="Dual reservoir model"></div>
                         <div class="project-info">
-                            <p>線条体のマトリックスとストリオソームに着想を得た2つのリカレントネットワーク（リザバー）が、互いの活動を予測し合うモデルです。この結合によって、脳で観察されるものに近い複雑で連続的なパターンが生まれます。現在、MuJoCoの物理シミュレーション上での身体の運動制御に拡張しています。</p>
-                            <p class="project-citation">A dual reservoir computing framework modeling complex continuous dynamic patterns through two interconnected artificial neural network clusters, K Hirokane et al., 準備中 <a href="https://github.com/Ume-Chika/ReservoirComputing" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                            <p>線条体のマトリックスとストリオソームに着想を得た2つのリカレントネットワーク（リザバー）が、互いの活動を予測し合うモデルです。この結合によって、脳で観察されるものに近い複雑で連続的なパターンが生まれ、ステップホイール上のマウスの線条体で記録したチャンクに関わる活動も再現します。</p>
+<p>進行中：ロボティクスへの展開として、このデュアル・リザバーを制御器に使い、MuJoCo上でステップホイールを走る身体のリズミックな歩行を制御しています。同じ学習量で深層強化学習の制御器（PPO、SAC、リカレントPPO）と比較しています。</p>
+                            <p class="project-citation">A dual reservoir computing framework modeling complex continuous dynamic patterns through two interconnected artificial neural network clusters, K Hirokane et al., 準備中 </p>
                         </div>
                     </div>
                 </div>
@@ -52,7 +53,7 @@
                         <div class="project-image"><img src="../images/striosomal.jpg" alt="Striosomal D1 and D2 pathways"></div>
                         <div class="project-info">
                             <p>ストリオソームからドーパミンニューロンへ向かう、直接路（D1）と間接路（D2）の並列な経路を同定しました。大脳基底核の古典的な直接路・間接路モデルを拡張する結果です。関連研究では、線条体のアストロサイトがドーパミンのダイナミクスと行動状態の切り替えに関わることを示しました。</p>
-<p>進行中：四隅に報酬ポートのある課題を行うマウスで、線条体全域からNeuropixelsとドーパミンセンサーを同時に記録し、潜在力学モデルで解析しています。</p>
+<p>進行中：自由行動中のマウスの線条体から、Neuropixels 2.0とドーパミンセンサー（GRAB-DA）を同時に記録し、姿勢推定と行動シラブル（keypoint-MoSeq）と同じ時間軸で揃えて、潜在力学モデルで解析しています。並行して、ストリオソームとマトリックスのニューロンのバーストがドーパミンニューロンにどう届くかを、NEURONの生物物理モデルで比較しています。</p>
                             <p class="project-citation">Striosomes control dopamine via dual pathways paralleling canonical basal ganglia circuits, I Lazaridis, K Hirokane et al., <em>Current Biology</em>, 2024 <a href="../Paper/Lazaridis_Hirokane_CurrBiol_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TwoPathway" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Striatal astrocytes influence dopamine dynamics and behavioral state transitions, I Lazaridis, K Hirokane et al., <em>bioRxiv</em>, 2024 <a href="../Paper/Lazaridis_Hirokane_bioRxiv_2025.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Astrocyte" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Neuropixels + dopamine photometry analysis pipeline <a href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
                         </div>
                     </div>
@@ -63,7 +64,8 @@
                         <div class="project-image"><img src="../images/tilenet.jpg" alt="TileNet"></div>
                         <div class="project-info">
                             <p>皮質-大脳基底核のモジュールを横に敷き詰めたニューラルネットワークです。経路間の構造の違いがTD誤差を計算し、迷路課題やCartPoleなどの制御課題を学習します。拡張版では、黒質網様部（SNr）の活動のずれを最小化することで、1つの回路が複数の文脈を学習できることを示しました。</p>
-                            <p class="project-citation">Horizontally tiled network of cortico-basal ganglia-like modules performs reinforcement learning, K Hirokane et al., <em>Scientific Reports</em>, 2026 <a href="../Paper/Hirokane_SciRep_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TileNet" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">SNr activity deviation minimization enables multi-context reinforcement learning in a cortico-basal ganglia circuit, K Hirokane et al., <em>Neuroscience 2026 (SfN)</em>, 2026 </p>
+<p>進行中：黒質網様部ニューロンのNEURON生物物理モデルで、この学習則がどんな条件で働き続けるか（たとえばKCC2による塩化物の汲み出しが低下したとき）と、集中学習と分散学習で何が予測されるかを調べています。</p>
+                            <p class="project-citation">Horizontally tiled network of cortico-basal ganglia-like modules performs reinforcement learning, K Hirokane et al., <em>Scientific Reports</em>, 2026 <a href="../Paper/Hirokane_SciRep_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a></p><p class="project-citation">SNr activity deviation minimization enables multi-context reinforcement learning in a cortico-basal ganglia circuit, K Hirokane et al., <em>Neuroscience 2026 (SfN)</em>, 2026 </p>
                         </div>
                     </div>
                 </div>
@@ -73,7 +75,7 @@
                         <div class="project-image"><img src="../images/loop_alignment.png" alt="Loop Alignment"></div>
                         <div class="project-info">
                             <p>誤差逆伝播法は、フィードバックの重みがフィードフォワードの重みの正確な転置であることを必要としますが、脳がそれを満たすとは考えにくいです。予測符号化ではこれが不要であることを示しました。フィードバック経路が固定のランダム行列でも、推論のループがフィードフォワードの重みをその転置へと揃え、完全に対称なネットワークと同等に学習します。同じ仕組みで、2つのネットワークが回路を共有しながら同時に学習できます。</p>
-                            <p class="project-citation">Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity, K Hirokane, R Ueno, T Kitsukawa, <em>NeurIPS</em>, 2026 <a href="../Paper/Hirokane_LoopAlignment_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/LoopAlignment" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                            <p class="project-citation">Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity, K Hirokane, R Ueno, T Kitsukawa, <em>NeurIPS</em>, 2026 <a href="../Paper/Hirokane_LoopAlignment_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a></p>
                         </div>
                     </div>
                 </div>
