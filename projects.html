@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Kojiro Hirokane</title>
+    <meta name="description" content="Personal webpage of Kojiro Hirokane, systems neuroscientist and postdoctoral researcher at MIT.">
+    <link rel="alternate" hreflang="en" href="https://hirokame.github.io/projects.html">
+    <link rel="alternate" hreflang="ja" href="https://hirokame.github.io/ja/projects.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="lang-en">
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="./" class="nav-name">Kojiro Hirokane</a>
+            <div class="nav-links"><a href="./" class="nav-link">Home</a><a href="projects.html" class="nav-link active">Projects</a><a href="publications.html" class="nav-link">Publications</a><a href="others.html" class="nav-link">Others</a><a href="ja/projects.html" class="nav-lang" lang="ja">日本語</a></div>
+        </div>
+    </nav>
+    <div class="content-wrapper">
+        <section class="page-section">
+            <h3 class="section-title">Projects</h3>
+            <p class="section-lead">My main research lines, from experiments in behaving mice to theory.</p>
+            <div class="projects-stack">
+                <div class="project-row fade-in">
+                    <h4 class="project-title">How the basal ganglia organize complex motor sequences</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="images/step_wheel.jpg" alt="Step-wheel task"></div>
+                        <div class="project-info">
+                            <p>I developed the step-wheel task, in which mice run on a wheel with irregularly placed pegs and must coordinate continuous, complex stepping. Mice spontaneously grouped their steps into rhythmic chunks, and neurons in the striatum represented the rhythm parameters of these chunks.</p>
+                            <p class="project-citation">Emergence of rhythmic chunking in complex stepping of mice, K Hirokane et al., <em>iScience</em>, 2023 <a href="Paper/Hirokane_iScience_2023.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Step_Wheel" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Representation of rhythmic chunking in striatum of mice executing complex continuous movement sequences, K Hirokane et al., <em>Cell Reports</em>, 2024 <a href="Paper/Hirokane_CellRep_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Chunk_Neuron" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">A dual-reservoir model of continuous dynamics</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="images/dual_reservoir.png" alt="Dual reservoir model"></div>
+                        <div class="project-info">
+                            <p>Two recurrent networks (reservoirs), inspired by the matrix and striosome compartments of the striatum, predict each other's activity. Coupled this way, they generate complex continuous patterns with dynamics similar to those observed in the brain. I am now extending the model to the motor control of simulated bodies in MuJoCo.</p>
+                            <p class="project-citation">A dual reservoir computing framework modeling complex continuous dynamic patterns through two interconnected artificial neural network clusters, K Hirokane et al., in prep <a href="https://github.com/Ume-Chika/ReservoirComputing" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">Striosomal pathways and the control of dopamine</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="images/striosomal.jpg" alt="Striosomal D1 and D2 pathways"></div>
+                        <div class="project-info">
+                            <p>We identified parallel striosomal direct (D1) and indirect (D2) pathways that target dopamine neurons, extending the classic direct-indirect model of the basal ganglia. Related work shows that striatal astrocytes shape dopamine dynamics and behavioral state transitions.</p>
+<p>Ongoing: simultaneous Neuropixels and dopamine-sensor recordings across the striatum in mice performing a four-corner reward-seeking task, analyzed with latent dynamical models.</p>
+                            <p class="project-citation">Striosomes control dopamine via dual pathways paralleling canonical basal ganglia circuits, I Lazaridis, K Hirokane et al., <em>Current Biology</em>, 2024 <a href="Paper/Lazaridis_Hirokane_CurrBiol_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TwoPathway" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Striatal astrocytes influence dopamine dynamics and behavioral state transitions, I Lazaridis, K Hirokane et al., <em>bioRxiv</em>, 2024 <a href="Paper/Lazaridis_Hirokane_bioRxiv_2025.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Astrocyte" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Neuropixels + dopamine photometry analysis pipeline <a href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">TileNet: reinforcement learning by tiled cortico-basal ganglia modules</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="images/tilenet.jpg" alt="TileNet"></div>
+                        <div class="project-info">
+                            <p>A neural network built from horizontally tiled cortico-basal ganglia modules. Architectural differences between the pathways compute the temporal-difference error, and the network learns maze and control tasks such as CartPole. In an extended version, minimizing the deviation of SNr activity lets one circuit learn multiple contexts.</p>
+                            <p class="project-citation">Horizontally tiled network of cortico-basal ganglia-like modules performs reinforcement learning, K Hirokane et al., <em>Scientific Reports</em>, 2026 <a href="Paper/Hirokane_SciRep_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TileNet" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">SNr activity deviation minimization enables multi-context reinforcement learning in a cortico-basal ganglia circuit, K Hirokane et al., <em>Neuroscience 2026 (SfN)</em>, 2026 </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">Loop Alignment: learning without weight transport in predictive coding</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="images/loop_alignment.png" alt="Loop Alignment"></div>
+                        <div class="project-info">
+                            <p>Backpropagation needs feedback weights that exactly mirror the feedforward weights, which the brain is unlikely to have. We showed that predictive coding does not need this: even with a fixed random feedback pathway, the inference loop turns the feedforward weights toward its transpose, and the network learns as well as one with exact symmetry. The same mechanism lets two networks share circuits and learn at the same time.</p>
+                            <p class="project-citation">Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity, K Hirokane, R Ueno, T Kitsukawa, <em>NeurIPS</em>, 2026 <a href="Paper/Hirokane_LoopAlignment_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/LoopAlignment" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 Kojiro Hirokane</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
