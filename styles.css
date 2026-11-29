@@ -569,7 +569,7 @@ body.lang-ja .bio { line-height: 1.9; }
     border-radius: 999px;
 }
 .other-link { font-size: 0.9rem; color: #0f172a; white-space: nowrap; }
-.other-private { font-size: 0.8rem; color: #9ca3af; white-space: nowrap; }
+.other-private { font-size: 0.8rem; color: var(--text-secondary); white-space: nowrap; }
 
 @media (max-width: 768px) {
     .nav-inner { padding: 0.8rem 1.2rem; }
