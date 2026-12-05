@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Other Projects | Kojiro Hirokane</title>
+    <meta name="description" content="Personal webpage of Kojiro Hirokane, systems neuroscientist and postdoctoral researcher at MIT.">
+    <link rel="alternate" hreflang="en" href="https://hirokame.github.io/others.html">
+    <link rel="alternate" hreflang="ja" href="https://hirokame.github.io/ja/others.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="lang-en">
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="./" class="nav-name">Kojiro Hirokane</a>
+            <div class="nav-links"><a href="./" class="nav-link">Home</a><a href="projects.html" class="nav-link">Projects</a><a href="publications.html" class="nav-link">Publications</a><a href="others.html" class="nav-link active">Others</a><a href="ja/others.html" class="nav-lang" lang="ja">日本語</a></div>
+        </div>
+    </nav>
+    <div class="content-wrapper">
+        <section class="page-section">
+            <h3 class="section-title">Other Projects</h3>
+            <p class="section-lead">Side quests outside my main research: software, AI agents, apps, and small modeling explorations.</p>
+            <h4 class="sub-title">Research software</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>MiceType</h5>
+                        <p>Audits mouse datasets for "silent" variables such as substrain, age, sex, cohort, rig and experimenter. One command writes an HTML report: whether adjustment changes the conclusions, whether the design is balanced, where the variance comes from, and an ARRIVE 2.0 covariate table to report.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">statistics</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Behavior task control</h5>
+                        <p>Arduino and Bonsai code that runs behavioral tasks: reward delivery, lick sensing and camera synchronization.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Arduino</span><span class="tag">Bonsai</span></div><a class="other-link" href="https://github.com/hirokame/TaskControl" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Photometry QC</h5>
+                        <p>Quick quality-control scripts for Doric and TDT dopamine photometry recordings.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">photometry</span></div><a class="other-link" href="https://github.com/hirokame/DA_comparison" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">AI agents & automation</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Autonomous scientist</h5>
+                        <p>A team of agents that runs the research loop around the clock on three lab GPU machines: from a question, it drafts hypotheses, reads papers, analyzes data and reports. Guardrails are built in: raw data is read-only, plans are pre-registered, every test is logged to control multiple comparisons, and every claim links to its run, data and source.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">multi-agent</span><span class="tag">GPU cluster</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Self-improving local LLM</h5>
+                        <p>An automated fine-tuning loop for a small local model: train, evaluate on held-out data, promote or roll back, and ask a larger model to suggest new training examples. Runs nightly.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">fine-tuning</span><span class="tag">LoRA</span><span class="tag">Ollama</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">Web apps</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Hatsuan（ハツアン）</h5>
+                        <p>A place where people refine ideas with other people instead of only with AI: you post an idea and, in return, review someone else's. Reviewers are matched by field, and an idea map places ideas on axes you define, using text embeddings.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">Gemini</span><span class="tag">LINE</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Jibun Compass（ジブンコンパス）</h5>
+                        <p>A career and reskilling guide for Japan that replaces MBTI-style typing with validated models: a Big Five and RIASEC questionnaire plus an AI interview that checks answers against real episodes, then suggests jobs, qualifications and a six-month roadmap.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Claude API</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">Models & simulations</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Wheel-runner RL environment</h5>
+                        <p>A Gym environment of the step-wheel task, where an agent with recurrent PPO learns to time its steps on pegs.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Gym</span><span class="tag">PPO</span></div><a class="other-link" href="https://github.com/hirokame/Gym_Wheelrunner" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Delayed Spiking Attractor Network</h5>
+                        <p>An idea model in which exploration emerges from neural instability: when no attractor wins, the restless network activity itself drives exploratory movements.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">spiking network</span><span class="tag">exploration</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Spiking basal ganglia network</h5>
+                        <p>An integrate-and-fire model of the cortex–striatum–GPe–SNr–thalamus loop with D1 and D2 pathways.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">spiking network</span></div><a class="other-link" href="https://github.com/hirokame/SNN" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Backprop with basal ganglia</h5>
+                        <p>An early experiment combining backpropagation with a basal ganglia learning signal.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">learning rules</span></div><a class="other-link" href="https://github.com/hirokame/BPBG" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Phase-coupled oscillators</h5>
+                        <p>Simulations of coupled phase oscillators.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">dynamics</span></div><a class="other-link" href="https://github.com/hirokame/Phase_coupling" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">Competitions & teaching</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Medical AI competition</h5>
+                        <p>5th place, National Competition of Medical AI (Kaggle), 2021.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Kaggle</span></div></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Neuromatch Academy</h5>
+                        <p>Teaching assistant for the Deep Learning course, 2021.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">teaching</span></div></div>
+                    </div>
+                </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 Kojiro Hirokane</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

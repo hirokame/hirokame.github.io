@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>研究 | 広兼 浩二朗</title>
+    <meta name="description" content="システム神経科学者・MIT博士研究員、広兼浩二朗のウェブサイト。">
+    <link rel="alternate" hreflang="en" href="https://hirokame.github.io/projects.html">
+    <link rel="alternate" hreflang="ja" href="https://hirokame.github.io/ja/projects.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="lang-ja">
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="./" class="nav-name">広兼 浩二朗</a>
+            <div class="nav-links"><a href="./" class="nav-link">ホーム</a><a href="projects.html" class="nav-link active">研究</a><a href="publications.html" class="nav-link">業績</a><a href="others.html" class="nav-link">その他</a><a href="../projects.html" class="nav-lang" lang="en">English</a></div>
+        </div>
+    </nav>
+    <div class="content-wrapper">
+        <section class="page-section">
+            <h3 class="section-title">研究</h3>
+            <p class="section-lead">行動中のマウスを使った実験から理論まで、主な研究テーマです。</p>
+            <div class="projects-stack">
+                <div class="project-row fade-in">
+                    <h4 class="project-title">大脳基底核は複雑な運動系列をどう組み立てるか</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="../images/step_wheel.jpg" alt="Step-wheel task"></div>
+                        <div class="project-info">
+                            <p>不規則に足場が並んだホイールの上をマウスが走り続ける「ステップホイール課題」を開発しました。マウスは連続した複雑なステップを自発的にリズミックなまとまり（チャンク）に分けて実行し、線条体のニューロンがそのリズムのパラメータを表現していることを明らかにしました。</p>
+                            <p class="project-citation">Emergence of rhythmic chunking in complex stepping of mice, K Hirokane et al., <em>iScience</em>, 2023 <a href="../Paper/Hirokane_iScience_2023.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Step_Wheel" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Representation of rhythmic chunking in striatum of mice executing complex continuous movement sequences, K Hirokane et al., <em>Cell Reports</em>, 2024 <a href="../Paper/Hirokane_CellRep_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Chunk_Neuron" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">連続的なダイナミクスを生み出すデュアル・リザバーモデル</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="../images/dual_reservoir.png" alt="Dual reservoir model"></div>
+                        <div class="project-info">
+                            <p>線条体のマトリックスとストリオソームに着想を得た2つのリカレントネットワーク（リザバー）が、互いの活動を予測し合うモデルです。この結合によって、脳で観察されるものに近い複雑で連続的なパターンが生まれます。現在、MuJoCoの物理シミュレーション上での身体の運動制御に拡張しています。</p>
+                            <p class="project-citation">A dual reservoir computing framework modeling complex continuous dynamic patterns through two interconnected artificial neural network clusters, K Hirokane et al., 準備中 <a href="https://github.com/Ume-Chika/ReservoirComputing" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">ストリオソーム経路によるドーパミン制御</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="../images/striosomal.jpg" alt="Striosomal D1 and D2 pathways"></div>
+                        <div class="project-info">
+                            <p>ストリオソームからドーパミンニューロンへ向かう、直接路（D1）と間接路（D2）の並列な経路を同定しました。大脳基底核の古典的な直接路・間接路モデルを拡張する結果です。関連研究では、線条体のアストロサイトがドーパミンのダイナミクスと行動状態の切り替えに関わることを示しました。</p>
+<p>進行中：四隅に報酬ポートのある課題を行うマウスで、線条体全域からNeuropixelsとドーパミンセンサーを同時に記録し、潜在力学モデルで解析しています。</p>
+                            <p class="project-citation">Striosomes control dopamine via dual pathways paralleling canonical basal ganglia circuits, I Lazaridis, K Hirokane et al., <em>Current Biology</em>, 2024 <a href="../Paper/Lazaridis_Hirokane_CurrBiol_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TwoPathway" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Striatal astrocytes influence dopamine dynamics and behavioral state transitions, I Lazaridis, K Hirokane et al., <em>bioRxiv</em>, 2024 <a href="../Paper/Lazaridis_Hirokane_bioRxiv_2025.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Astrocyte" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Neuropixels + dopamine photometry analysis pipeline <a href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">TileNet：皮質-大脳基底核モジュールを敷き詰めた強化学習</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="../images/tilenet.jpg" alt="TileNet"></div>
+                        <div class="project-info">
+                            <p>皮質-大脳基底核のモジュールを横に敷き詰めたニューラルネットワークです。経路間の構造の違いがTD誤差を計算し、迷路課題やCartPoleなどの制御課題を学習します。拡張版では、黒質網様部（SNr）の活動のずれを最小化することで、1つの回路が複数の文脈を学習できることを示しました。</p>
+                            <p class="project-citation">Horizontally tiled network of cortico-basal ganglia-like modules performs reinforcement learning, K Hirokane et al., <em>Scientific Reports</em>, 2026 <a href="../Paper/Hirokane_SciRep_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TileNet" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">SNr activity deviation minimization enables multi-context reinforcement learning in a cortico-basal ganglia circuit, K Hirokane et al., <em>Neuroscience 2026 (SfN)</em>, 2026 </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">Loop Alignment：予測符号化における重み転送問題の解消</h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="../images/loop_alignment.png" alt="Loop Alignment"></div>
+                        <div class="project-info">
+                            <p>誤差逆伝播法は、フィードバックの重みがフィードフォワードの重みの正確な転置であることを必要としますが、脳がそれを満たすとは考えにくいです。予測符号化ではこれが不要であることを示しました。フィードバック経路が固定のランダム行列でも、推論のループがフィードフォワードの重みをその転置へと揃え、完全に対称なネットワークと同等に学習します。同じ仕組みで、2つのネットワークが回路を共有しながら同時に学習できます。</p>
+                            <p class="project-citation">Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity, K Hirokane, R Ueno, T Kitsukawa, <em>NeurIPS</em>, 2026 <a href="../Paper/Hirokane_LoopAlignment_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/LoopAlignment" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 Kojiro Hirokane</p>
+        </footer>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
