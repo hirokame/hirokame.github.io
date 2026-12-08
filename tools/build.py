@@ -3,6 +3,10 @@ Edit this file, then run:  python3 tools/build.py
 """
 import os, html
 
+# Japanese pages are kept in the data below but not published for now.
+# Set to True to build ja/ and show the language switch again.
+BUILD_JA = False
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ME = "Hirokane, K."
 
@@ -478,6 +482,9 @@ def esc(s): return html.escape(s, quote=False)
 
 def head(L, i, pre):
     t = T[L]
+    page = PAGES[i] if i else ''
+    alt = (f'    <link rel="alternate" hreflang="en" href="https://hirokame.github.io/{page}">\n'
+           f'    <link rel="alternate" hreflang="ja" href="https://hirokame.github.io/ja/{page}">\n') if BUILD_JA else ""
     return f"""<!DOCTYPE html>
 <html lang="{t['lang']}">
 
@@ -486,9 +493,7 @@ def head(L, i, pre):
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{esc(t['titles'][i])}</title>
     <meta name="description" content="{esc(t['desc'])}">
-    <link rel="alternate" hreflang="en" href="https://hirokame.github.io/{PAGES[i] if i else ''}">
-    <link rel="alternate" hreflang="ja" href="https://hirokame.github.io/ja/{PAGES[i] if i else ''}">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+{alt}    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{pre}styles.css">
@@ -504,10 +509,12 @@ def nav(L, i, pre):
         for k in range(4))
     sw_label, sw_pre = t["switch"]
     sw_href = sw_pre + (PAGES[i] if i else "")
+    lang_link = (f'<a href="{sw_href}" class="nav-lang" lang="{"ja" if L == "en" else "en"}">{sw_label}</a>'
+                 if BUILD_JA else "")
     return f"""    <nav class="site-nav">
         <div class="nav-inner">
             <a href="./" class="nav-name">{t['name']}</a>
-            <div class="nav-links">{items}<a href="{sw_href}" class="nav-lang" lang="{'ja' if L == 'en' else 'en'}">{sw_label}</a></div>
+            <div class="nav-links">{items}{lang_link}</div>
         </div>
     </nav>
 """
@@ -648,7 +655,8 @@ def page_others(L, pre):
 """
 
 def build():
-    for L, sub in (("en", ""), ("ja", "ja")):
+    langs = (("en", ""), ("ja", "ja")) if BUILD_JA else (("en", ""),)
+    for L, sub in langs:
         pre = "../" if sub else ""
         outdir = os.path.join(ROOT, sub)
         os.makedirs(outdir, exist_ok=True)
@@ -657,7 +665,7 @@ def build():
             doc = head(L, i, pre) + nav(L, i, pre) + '    <div class="content-wrapper">\n' + fn(L, pre) + foot(pre)
             with open(os.path.join(outdir, PAGES[i]), "w", encoding="utf-8") as f:
                 f.write(doc)
-    print("built 8 pages")
+    print(f"built {4 * len(langs)} pages")
 
 if __name__ == "__main__":
     build()
