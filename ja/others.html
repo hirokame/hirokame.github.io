@@ -24,26 +24,46 @@
     <div class="content-wrapper">
         <section class="page-section">
             <h3 class="section-title">その他のプロジェクト</h3>
-            <p class="section-lead">本業の研究以外のサイドクエスト：ソフトウェア、AIエージェント、Webアプリ、小さなモデルの試作など。</p>
-            <h4 class="sub-title">研究のサイドクエスト</h4>
+            <p class="section-lead">本業の研究以外のサイドクエスト：脳波のBCI、AIエージェントと研究ツール、Webアプリ、初期のモデルの試作など。</p>
+            <h4 class="sub-title">脳波とブレイン・コンピュータ・インターフェース</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
-                        <h5>Neuron Identity Conditioning (NIC)</h5>
-                        <p>数百匹のマウスのNeuropixels記録で事前学習し、未知の個体へ転移させる公開ベンチマーク「IBL BrainWideBench」への提出モデルです。既存モデルは、未知の個体のニューロンをセッションごとの較正なしには表現できず、行動の解読が得意なモデルは脳領域の識別に失敗します。NICはニューロンの同一性で条件づけることで、この両方に取り組みます。</p>
-                        <div class="other-foot"><div class="tags"><span class="tag">neural foundation model</span><span class="tag">BrainWideBench</span><span class="tag">Slurm</span></div><span class="other-private">非公開リポジトリ</span></div>
+                        <h5>Brain Gym</h5>
+                        <p>4チャネルのOpenBCIで動かす個人用の脳波アプリです。較正、評価、脳タイプのプロファイル、ニューロフィードバック訓練、進捗の記録までを備えています。その上で、ゲーマー向けの脳のウォームアップ（シャム対照つき）、エラー関連電位で採点するAIチャット、注意がそれたら鳴るマインドフルネスの鐘といった実験を作りました。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">OpenBCI</span><span class="tag">EEG</span><span class="tag">neurofeedback</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Language fluency meter</h5>
+                        <p>音声で聞いた英単語の意味を脳が自動的に取り出せているかを、翻訳プライミング課題でのN400という脳波の反応から読み取るプロトタイプです。新しく覚えた単語が、数日の学習で「知らない」から「分かる」に変わっていく様子を見せることを目指しています。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">EEG</span><span class="tag">N400</span><span class="tag">language learning</span></div><span class="other-private">非公開リポジトリ</span></div>
                     </div>
                     <div class="other-card fade-in">
                         <h5>Visual prosthesis, in silico</h5>
-                        <p>大脳皮質への視覚プロテーゼを端から端までシミュレーションするパイプラインです。微小電極がつくる電場、多コンパートメントのニューロンモデル、集団の動員、眼内閃光（フォスフェン）の描画、画像の符号化方式、文字の視力までをつなぎ、1相あたりの電荷、チャネル数、視線計測の遅延、電極のずれに対する再較正といった製品の設計要件を導きます。</p>
+                        <p>大脳皮質への視覚プロテーゼを端から端までシミュレーションするパイプラインです。微小電極がつくる電場、多コンパートメントのニューロンモデル、集団の動員、フォスフェンの描画、画像の符号化方式、文字の視力までをつなぎ、1相あたりの電荷、チャネル数、視線計測の遅延といった設計要件を導きます。</p>
                         <div class="other-foot"><div class="tags"><span class="tag">BCI</span><span class="tag">NEURON</span><span class="tag">FEM</span></div><span class="other-private">非公開リポジトリ</span></div>
                     </div>
                 </div>
-            <h4 class="sub-title">研究用ソフトウェア</h4>
+            <h4 class="sub-title">AIエージェントと研究ツール</h4>
                 <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Autonomous scientist</h5>
+                        <p>研究室の3台のGPUマシン上で、研究のループを24時間回すエージェント群です。疑問を投げると、仮説の立案、文献調査、データ解析、報告までを行います。生データは読み取り専用、検証計画は事前登録、すべての検定を台帳に記録して多重比較を管理し、すべての主張を実行記録・データ・出典に辿れるようにしています。同じエージェントが、モデル排除の理論づくりの作業場でも働いています。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">multi-agent</span><span class="tag">GPU cluster</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Self-improving local LLM</h5>
+                        <p>小さなローカルLLMを自動で改善するループです。学習、検証データでの評価、採用か巻き戻し、大きなモデルによる追加データの提案を、毎晩自動で回します。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">fine-tuning</span><span class="tag">LoRA</span><span class="tag">Ollama</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
                     <div class="other-card fade-in">
                         <h5>MiceType</h5>
                         <p>系統・週齢・性別・コホート・装置・実験者といった「見えない変数」をマウスのデータから監査するツールです。コマンド1つで、補正すると結論が変わるか、実験計画に偏りがないか、分散がどこから来るかをHTMLにまとめ、論文用のARRIVE 2.0の共変量表まで出力します。</p>
                         <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">statistics</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Neuropixels + photometry pipeline</h5>
+                        <p>1回の記録を、SpikeGLXとTDTの生ファイルから、ソーティング済みのユニット、共通の時間軸の上のイベント、波形の指標、細胞種のラベル、LFP、ドーパミンのdF/Fまで処理するパイプライン。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">Neuropixels</span></div><a class="other-link" href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
                     </div>
                     <div class="other-card fade-in">
                         <h5>Behavior task control</h5>
@@ -56,20 +76,7 @@
                         <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">photometry</span></div><a class="other-link" href="https://github.com/hirokame/DA_comparison" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
                     </div>
                 </div>
-            <h4 class="sub-title">AIエージェント・自動化</h4>
-                <div class="others-grid">
-                    <div class="other-card fade-in">
-                        <h5>Autonomous scientist</h5>
-                        <p>研究室の3台のGPUマシン上で、研究のループを24時間回すエージェント群です。疑問を投げると、仮説の立案、文献調査、データ解析、報告までを行います。生データは読み取り専用、検証計画は事前登録、すべての検定を台帳に記録して多重比較を管理し、すべての主張を実行記録・データ・出典に辿れるようにしています。</p>
-                        <div class="other-foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">multi-agent</span><span class="tag">GPU cluster</span></div><span class="other-private">非公開リポジトリ</span></div>
-                    </div>
-                    <div class="other-card fade-in">
-                        <h5>Self-improving local LLM</h5>
-                        <p>小さなローカルLLMを自動で改善するループです。学習、検証データでの評価、採用か巻き戻し、大きなモデルによる追加データの提案を、毎晩自動で回します。</p>
-                        <div class="other-foot"><div class="tags"><span class="tag">fine-tuning</span><span class="tag">LoRA</span><span class="tag">Ollama</span></div><span class="other-private">非公開リポジトリ</span></div>
-                    </div>
-                </div>
-            <h4 class="sub-title">Webアプリ</h4>
+            <h4 class="sub-title">Webアプリとゲーム</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
                         <h5>Hatsuan（ハツアン）</h5>
@@ -77,12 +84,22 @@
                         <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">Gemini</span><span class="tag">LINE</span></div><span class="other-private">非公開リポジトリ</span></div>
                     </div>
                     <div class="other-card fade-in">
+                        <h5>Hatsuan Kids</h5>
+                        <p>ビデオ通話で行う子どものグループの話し合いを進める画面です。名前を出さずにアイデアのカードを書き、他の人の案にのっかる・質問する・反対することができ、話し合いがどう形になったかをふり返ります。保護者への月の報告も作れます。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">education</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
                         <h5>Jibun Compass（ジブンコンパス）</h5>
                         <p>MBTI型の診断を、検証されたモデル（Big FiveとRIASEC）に置き換えた日本向けのキャリア・リスキリング診断です。アンケートとAI面談で行動エピソードを確かめ、向いている職業、資格、半年のロードマップを提案します。</p>
                         <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Claude API</span></div><span class="other-private">非公開リポジトリ</span></div>
                     </div>
+                    <div class="other-card fade-in">
+                        <h5>One Truth, Two AI Lies</h5>
+                        <p>人間の回答1つと、人間のふりをしたAIの回答2つを見て、どれが本物かを当てるゲームです。たまった投票が「人間らしさ」のデータセットになります。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">game</span><span class="tag">dataset</span><span class="tag">LLM</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
                 </div>
-            <h4 class="sub-title">モデル・シミュレーション</h4>
+            <h4 class="sub-title">初期のモデルとシミュレーション</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
                         <h5>Wheel-runner RL environment</h5>

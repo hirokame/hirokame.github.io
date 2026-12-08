@@ -24,10 +24,11 @@
     <div class="content-wrapper">
         <section class="page-section">
             <h3 class="section-title">Projects</h3>
-            <p class="section-lead">My main research lines, from experiments in behaving mice to theory.</p>
+            <p class="section-lead">My main research, in three themes: experiments, circuit models, and learning rules and methods.</p>
+            <h3 class="theme-title">Experiments: the basal ganglia in behaving mice</h3>
             <div class="projects-stack">
                 <div class="project-row fade-in">
-                    <h4 class="project-title">How the basal ganglia organize complex motor sequences</h4>
+                    <h4 class="project-title">How the basal ganglia organize complex motor sequences <span class="status status-pub">Published</span></h4>
                     <div class="project-content">
                         <div class="project-image"><img src="images/step_wheel.jpg" alt="Step-wheel task"></div>
                         <div class="project-info">
@@ -37,29 +38,30 @@
                     </div>
                 </div>
                 <div class="project-row fade-in">
-                    <h4 class="project-title">A dual-reservoir model of continuous dynamics</h4>
-                    <div class="project-content">
-                        <div class="project-image"><img src="images/dual_reservoir.png" alt="Dual reservoir model"></div>
-                        <div class="project-info">
-                            <p>Two recurrent networks (reservoirs), inspired by the matrix and striosome compartments of the striatum, predict each other's activity. Coupled this way, they generate complex continuous patterns with dynamics similar to those observed in the brain, including the chunk-related activity we recorded in the striatum of mice on the step-wheel.</p>
-<p>Ongoing: a robotics spin-off uses the dual reservoir as a controller for rhythmic locomotion of a simulated body on the step-wheel in MuJoCo, compared with deep reinforcement learning controllers (PPO, SAC, recurrent PPO) under the same training budget.</p>
-                            <p class="project-citation">A dual reservoir computing framework modeling complex continuous dynamic patterns through two interconnected artificial neural network clusters, K Hirokane et al., in prep </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-row fade-in">
-                    <h4 class="project-title">Striosomal pathways and the control of dopamine</h4>
+                    <h4 class="project-title">Striosomal pathways and the control of dopamine <span class="status status-pub">Published</span></h4>
                     <div class="project-content">
                         <div class="project-image"><img src="images/striosomal.jpg" alt="Striosomal D1 and D2 pathways"></div>
                         <div class="project-info">
                             <p>We identified parallel striosomal direct (D1) and indirect (D2) pathways that target dopamine neurons, extending the classic direct-indirect model of the basal ganglia. Related work shows that striatal astrocytes shape dopamine dynamics and behavioral state transitions.</p>
-<p>Ongoing: simultaneous Neuropixels 2.0 and dopamine-sensor (GRAB-DA) recordings in the striatum of freely moving mice, aligned on one clock with pose tracking and behavioral syllables (keypoint-MoSeq) and analyzed with latent dynamical models. In parallel, biophysical NEURON models compare how bursts in striosomal and matrix neurons reach dopamine neurons.</p>
-                            <p class="project-citation">Striosomes control dopamine via dual pathways paralleling canonical basal ganglia circuits, I Lazaridis, K Hirokane et al., <em>Current Biology</em>, 2024 <a href="Paper/Lazaridis_Hirokane_CurrBiol_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TwoPathway" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Striatal astrocytes influence dopamine dynamics and behavioral state transitions, I Lazaridis, K Hirokane et al., <em>bioRxiv</em>, 2024 <a href="Paper/Lazaridis_Hirokane_bioRxiv_2025.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Astrocyte" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Neuropixels + dopamine photometry analysis pipeline <a href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                            <p class="project-citation">Striosomes control dopamine via dual pathways paralleling canonical basal ganglia circuits, I Lazaridis, K Hirokane et al., <em>Current Biology</em>, 2024 <a href="Paper/Lazaridis_Hirokane_CurrBiol_2024.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/TwoPathway" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p><p class="project-citation">Striatal astrocytes influence dopamine dynamics and behavioral state transitions, I Lazaridis, K Hirokane et al., <em>bioRxiv</em>, 2024 <a href="Paper/Lazaridis_Hirokane_bioRxiv_2025.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a> <a href="https://github.com/hirokame/Astrocyte" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
                         </div>
                     </div>
                 </div>
                 <div class="project-row fade-in">
-                    <h4 class="project-title">TileNet: reinforcement learning by tiled cortico-basal ganglia modules</h4>
+                    <h4 class="project-title">Striatal populations and dopamine during free behavior <span class="status status-ongoing">Ongoing</span></h4>
+                    <div class="project-content no-image">
+                        
+                        <div class="project-info">
+                            <p>Simultaneous Neuropixels 2.0 and dopamine-sensor (GRAB-DA) recordings in the striatum of freely moving mice, with pose tracking and behavioral syllables (keypoint-MoSeq) on the same clock. Two paradigms: a four-corner task in which mice collect water clockwise or counterclockwise and the rewarded direction switches without warning, and open-field behavior. I analyze them with latent dynamical models to ask how striatal populations and dopamine track action sequences, strategy and context.</p>
+                            <p class="project-citation">Neuropixels + photometry preprocessing pipeline <a href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">&lt;code&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h3 class="theme-title">Models: from circuits to a theory of the basal ganglia loop</h3>
+            <div class="projects-stack">
+                <div class="project-row fade-in">
+                    <h4 class="project-title">TileNet: reinforcement learning by tiled cortico-basal ganglia modules <span class="status status-pub">Published</span></h4>
                     <div class="project-content">
                         <div class="project-image"><img src="images/tilenet.jpg" alt="TileNet"></div>
                         <div class="project-info">
@@ -70,12 +72,57 @@
                     </div>
                 </div>
                 <div class="project-row fade-in">
-                    <h4 class="project-title">Loop Alignment: learning without weight transport in predictive coding</h4>
+                    <h4 class="project-title">A dual-reservoir model of continuous dynamics <span class="status status-ongoing">Ongoing</span></h4>
+                    <div class="project-content">
+                        <div class="project-image"><img src="images/dual_reservoir.png" alt="Dual reservoir model"></div>
+                        <div class="project-info">
+                            <p>Two recurrent networks (reservoirs), inspired by the matrix and striosome compartments of the striatum, predict each other's activity. Coupled this way, they generate complex continuous patterns with dynamics similar to those observed in the brain, including the chunk-related activity we recorded in the striatum of mice on the step-wheel.</p>
+<p>Ongoing: a robotics spin-off uses the dual reservoir as a controller for rhythmic locomotion of a simulated body on the step-wheel in MuJoCo, compared with deep reinforcement learning controllers (PPO, SAC, recurrent PPO) under the same training budget.</p>
+                            <p class="project-citation">A dual reservoir computing framework modeling complex continuous dynamic patterns through two interconnected artificial neural network clusters, K Hirokane et al., in prep </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">Toward a theory of the basal ganglia loop, by model elimination <span class="status status-ongoing">Ongoing</span></h4>
+                    <div class="project-content no-image">
+                        
+                        <div class="project-info">
+                            <p>Above the individual projects sits one question: what does the basal ganglia loop compute? I collect candidate models, confront each with experimental facts it must explain, discard the ones the facts rule out, and design experiments that would separate the survivors. The work runs in a shared workspace where I and several AI agents read and edit the same documents. Biophysical NEURON models feed into it, for example one comparing how bursts in striosomal and matrix neurons reach dopamine neurons.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h3 class="theme-title">Learning rules and methods</h3>
+            <div class="projects-stack">
+                <div class="project-row fade-in">
+                    <h4 class="project-title">Loop Alignment: learning without weight transport in predictive coding <span class="status status-pub">Published</span></h4>
                     <div class="project-content">
                         <div class="project-image"><img src="images/loop_alignment.png" alt="Loop Alignment"></div>
                         <div class="project-info">
                             <p>Backpropagation needs feedback weights that exactly mirror the feedforward weights, which the brain is unlikely to have. We showed that predictive coding does not need this: even with a fixed random feedback pathway, the inference loop turns the feedforward weights toward its transpose, and the network learns as well as one with exact symmetry. The same mechanism lets two networks share circuits and learn at the same time.</p>
+<p>Ongoing: what can be learned with local learning rules alone, on hardware that cannot read its own forward weights.</p>
                             <p class="project-citation">Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity, K Hirokane, R Ueno, T Kitsukawa, <em>NeurIPS</em>, 2026 <a href="Paper/Hirokane_LoopAlignment_2026.pdf" target="_blank" rel="noopener noreferrer">&lt;pdf&gt;</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">oscseq: finding spike sequences multiplexed by oscillation phase <span class="status status-ongoing">Ongoing</span></h4>
+                    <div class="project-content no-image">
+                        
+                        <div class="project-info">
+                            <p>A method for unsupervised discovery of spike sequences that are organized by the phase of an ongoing oscillation. Standard seqNMF cannot tell the same sequence at the peak of an LFP oscillation from the trough. oscseq gives each spike a non-negative encoding of its phase, like the positional encoding of a transformer, so that ordinary seqNMF can separate cell assemblies made of exactly the same neurons. Planned as an open-source Python package.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="project-row fade-in">
+                    <h4 class="project-title">Neuron Identity Conditioning for a brain-wide neural foundation model <span class="status status-ongoing">Ongoing</span></h4>
+                    <div class="project-content no-image">
+                        
+                        <div class="project-info">
+                            <p>A submission to the IBL BrainWideBench, a public benchmark for pretraining on Neuropixels recordings from hundreds of mice and transferring to new animals. Current models cannot represent neurons from an unseen animal without per-session calibration, and models that decode behavior well fail at telling brain regions apart. NIC conditions the model on each neuron's identity to address both.</p>
+                            
                         </div>
                     </div>
                 </div>

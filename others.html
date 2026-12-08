@@ -24,26 +24,46 @@
     <div class="content-wrapper">
         <section class="page-section">
             <h3 class="section-title">Other Projects</h3>
-            <p class="section-lead">Side quests outside my main research: software, AI agents, apps, and small modeling explorations.</p>
-            <h4 class="sub-title">Research side quests</h4>
+            <p class="section-lead">Side quests outside my main research: EEG brain-computer interfaces, AI agents and research tools, web apps, and early modeling experiments.</p>
+            <h4 class="sub-title">EEG and brain-computer interfaces</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
-                        <h5>Neuron Identity Conditioning (NIC)</h5>
-                        <p>A model for the IBL BrainWideBench, a public benchmark for pretraining on Neuropixels recordings from hundreds of mice and transferring to new animals. Current models cannot represent neurons from an unseen animal without per-session calibration, and models that decode behavior fail at telling brain regions apart. NIC conditions the model on each neuron's identity to address both.</p>
-                        <div class="other-foot"><div class="tags"><span class="tag">neural foundation model</span><span class="tag">BrainWideBench</span><span class="tag">Slurm</span></div><span class="other-private">private repo</span></div>
+                        <h5>Brain Gym</h5>
+                        <p>A personal EEG app on a 4-channel OpenBCI board: calibration, assessment, a brain-type profile, neurofeedback training and progress tracking. Experiments built on it include a brain warm-up for gamers with a sham control, an AI chat scored by error-related potentials, and a mindfulness bell that rings when attention drifts.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">OpenBCI</span><span class="tag">EEG</span><span class="tag">neurofeedback</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Language fluency meter</h5>
+                        <p>A prototype that reads from EEG whether the brain automatically retrieves the meaning of a spoken English word, using the N400 response in a translation-priming task. The aim is to show newly learned words moving from unknown to known over days of study.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">EEG</span><span class="tag">N400</span><span class="tag">language learning</span></div><span class="other-private">private repo</span></div>
                     </div>
                     <div class="other-card fade-in">
                         <h5>Visual prosthesis, in silico</h5>
-                        <p>An end-to-end simulation of a cortical visual prosthesis: electric fields from microelectrodes, multicompartment neuron models, population recruitment, phosphene rendering, image-encoding strategies and simulated letter acuity. It turns biophysics into engineering requirements such as charge per phase, channel count, eye-tracker latency and recalibration after electrode drift.</p>
+                        <p>An end-to-end simulation of a cortical visual prosthesis: electric fields from microelectrodes, multicompartment neuron models, population recruitment, phosphene rendering, image-encoding strategies and simulated letter acuity. It turns biophysics into engineering requirements such as charge per phase, channel count and eye-tracker latency.</p>
                         <div class="other-foot"><div class="tags"><span class="tag">BCI</span><span class="tag">NEURON</span><span class="tag">FEM</span></div><span class="other-private">private repo</span></div>
                     </div>
                 </div>
-            <h4 class="sub-title">Research software</h4>
+            <h4 class="sub-title">AI agents and research tools</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
+                        <h5>Autonomous scientist</h5>
+                        <p>A team of agents that runs the research loop around the clock on three lab GPU machines: from a question, it drafts hypotheses, reads papers, analyzes data and reports. Raw data is read-only, plans are pre-registered, every test is logged to control multiple comparisons, and every claim links to its run, data and source. The same agents work on the model-elimination theory workspace.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">multi-agent</span><span class="tag">GPU cluster</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Self-improving local LLM</h5>
+                        <p>An automated fine-tuning loop for a small local model: train, evaluate on held-out data, promote or roll back, and ask a larger model to suggest new training examples. Runs nightly.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">fine-tuning</span><span class="tag">LoRA</span><span class="tag">Ollama</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
                         <h5>MiceType</h5>
-                        <p>Audits mouse datasets for "silent" variables such as substrain, age, sex, cohort, rig and experimenter. One command writes an HTML report: whether adjustment changes the conclusions, whether the design is balanced, where the variance comes from, and an ARRIVE 2.0 covariate table to report.</p>
+                        <p>Audits mouse datasets for "silent" variables such as substrain, age, sex, cohort, rig and experimenter. One command writes an HTML report: whether adjustment changes the conclusions, whether the design is balanced, where the variance comes from, and an ARRIVE 2.0 covariate table.</p>
                         <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">statistics</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Neuropixels + photometry pipeline</h5>
+                        <p>Takes one session from raw SpikeGLX and TDT files to sorted and curated units, events on one clock, waveform metrics, cell-type labels, LFP and dopamine dF/F.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">Neuropixels</span></div><a class="other-link" href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
                     </div>
                     <div class="other-card fade-in">
                         <h5>Behavior task control</h5>
@@ -56,20 +76,7 @@
                         <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">photometry</span></div><a class="other-link" href="https://github.com/hirokame/DA_comparison" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
                     </div>
                 </div>
-            <h4 class="sub-title">AI agents & automation</h4>
-                <div class="others-grid">
-                    <div class="other-card fade-in">
-                        <h5>Autonomous scientist</h5>
-                        <p>A team of agents that runs the research loop around the clock on three lab GPU machines: from a question, it drafts hypotheses, reads papers, analyzes data and reports. Guardrails are built in: raw data is read-only, plans are pre-registered, every test is logged to control multiple comparisons, and every claim links to its run, data and source.</p>
-                        <div class="other-foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">multi-agent</span><span class="tag">GPU cluster</span></div><span class="other-private">private repo</span></div>
-                    </div>
-                    <div class="other-card fade-in">
-                        <h5>Self-improving local LLM</h5>
-                        <p>An automated fine-tuning loop for a small local model: train, evaluate on held-out data, promote or roll back, and ask a larger model to suggest new training examples. Runs nightly.</p>
-                        <div class="other-foot"><div class="tags"><span class="tag">fine-tuning</span><span class="tag">LoRA</span><span class="tag">Ollama</span></div><span class="other-private">private repo</span></div>
-                    </div>
-                </div>
-            <h4 class="sub-title">Web apps</h4>
+            <h4 class="sub-title">Web apps and games</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
                         <h5>Hatsuan（ハツアン）</h5>
@@ -77,12 +84,22 @@
                         <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">Gemini</span><span class="tag">LINE</span></div><span class="other-private">private repo</span></div>
                     </div>
                     <div class="other-card fade-in">
+                        <h5>Hatsuan Kids</h5>
+                        <p>A facilitation screen for children's group discussions held over video calls: anonymous idea cards, building on, questioning and objecting to others' ideas, and a reflection that shows how the discussion took shape, with monthly reports to parents.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">education</span></div><span class="other-private">private repo</span></div>
+                    </div>
+                    <div class="other-card fade-in">
                         <h5>Jibun Compass（ジブンコンパス）</h5>
                         <p>A career and reskilling guide for Japan that replaces MBTI-style typing with validated models: a Big Five and RIASEC questionnaire plus an AI interview that checks answers against real episodes, then suggests jobs, qualifications and a six-month roadmap.</p>
                         <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Claude API</span></div><span class="other-private">private repo</span></div>
                     </div>
+                    <div class="other-card fade-in">
+                        <h5>One Truth, Two AI Lies</h5>
+                        <p>A game where players see one human answer and two answers written by AI pretending to be human, and guess which is real. The votes become a dataset of what makes an answer sound human.</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">game</span><span class="tag">dataset</span><span class="tag">LLM</span></div><span class="other-private">private repo</span></div>
+                    </div>
                 </div>
-            <h4 class="sub-title">Models & simulations</h4>
+            <h4 class="sub-title">Early models and simulations</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
                         <h5>Wheel-runner RL environment</h5>
@@ -110,7 +127,7 @@
                         <div class="other-foot"><div class="tags"><span class="tag">dynamics</span></div><a class="other-link" href="https://github.com/hirokame/Phase_coupling" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
                     </div>
                 </div>
-            <h4 class="sub-title">Competitions & teaching</h4>
+            <h4 class="sub-title">Competitions and teaching</h4>
                 <div class="others-grid">
                     <div class="other-card fade-in">
                         <h5>Medical AI competition</h5>
