@@ -1,6 +1,6 @@
 # hirokame.github.io
 
-Personal website of Kojiro Hirokane (English at `/`, Japanese at `/ja/`).
+Personal website of Kojiro Hirokane. Japanese pages are kept in `tools/build.py` (`BUILD_JA`) but not published for now.
 
 Pages: Home, Projects (main research), Publications, Others (side projects).
 
