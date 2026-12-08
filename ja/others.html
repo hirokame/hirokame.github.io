@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>その他のプロジェクト | 広兼 浩二朗</title>
+    <meta name="description" content="システム神経科学者・MIT博士研究員、広兼浩二朗のウェブサイト。">
+    <link rel="alternate" hreflang="en" href="https://hirokame.github.io/others.html">
+    <link rel="alternate" hreflang="ja" href="https://hirokame.github.io/ja/others.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="lang-ja">
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="./" class="nav-name">広兼 浩二朗</a>
+            <div class="nav-links"><a href="./" class="nav-link">ホーム</a><a href="projects.html" class="nav-link">研究</a><a href="publications.html" class="nav-link">業績</a><a href="others.html" class="nav-link active">その他</a><a href="../others.html" class="nav-lang" lang="en">English</a></div>
+        </div>
+    </nav>
+    <div class="content-wrapper">
+        <section class="page-section">
+            <h3 class="section-title">その他のプロジェクト</h3>
+            <p class="section-lead">本業の研究以外のサイドクエスト：脳波のBCI、AIエージェントと研究ツール、Webアプリ、初期のモデルの試作など。</p>
+            <h4 class="sub-title">脳波とブレイン・コンピュータ・インターフェース</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Brain Gym</h5>
+                        <p>4チャネルのOpenBCIで動かす個人用の脳波アプリです。較正、評価、脳タイプのプロファイル、ニューロフィードバック訓練、進捗の記録までを備えています。その上で、ゲーマー向けの脳のウォームアップ（シャム対照つき）、エラー関連電位で採点するAIチャット、注意がそれたら鳴るマインドフルネスの鐘といった実験を作りました。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">OpenBCI</span><span class="tag">EEG</span><span class="tag">neurofeedback</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Language fluency meter</h5>
+                        <p>音声で聞いた英単語の意味を脳が自動的に取り出せているかを、翻訳プライミング課題でのN400という脳波の反応から読み取るプロトタイプです。新しく覚えた単語が、数日の学習で「知らない」から「分かる」に変わっていく様子を見せることを目指しています。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">EEG</span><span class="tag">N400</span><span class="tag">language learning</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Visual prosthesis, in silico</h5>
+                        <p>大脳皮質への視覚プロテーゼを端から端までシミュレーションするパイプラインです。微小電極がつくる電場、多コンパートメントのニューロンモデル、集団の動員、フォスフェンの描画、画像の符号化方式、文字の視力までをつなぎ、1相あたりの電荷、チャネル数、視線計測の遅延といった設計要件を導きます。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">BCI</span><span class="tag">NEURON</span><span class="tag">FEM</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">AIエージェントと研究ツール</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Autonomous scientist</h5>
+                        <p>研究室の3台のGPUマシン上で、研究のループを24時間回すエージェント群です。疑問を投げると、仮説の立案、文献調査、データ解析、報告までを行います。生データは読み取り専用、検証計画は事前登録、すべての検定を台帳に記録して多重比較を管理し、すべての主張を実行記録・データ・出典に辿れるようにしています。同じエージェントが、モデル排除の理論づくりの作業場でも働いています。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">multi-agent</span><span class="tag">GPU cluster</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Self-improving local LLM</h5>
+                        <p>小さなローカルLLMを自動で改善するループです。学習、検証データでの評価、採用か巻き戻し、大きなモデルによる追加データの提案を、毎晩自動で回します。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">fine-tuning</span><span class="tag">LoRA</span><span class="tag">Ollama</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>MiceType</h5>
+                        <p>系統・週齢・性別・コホート・装置・実験者といった「見えない変数」をマウスのデータから監査するツールです。コマンド1つで、補正すると結論が変わるか、実験計画に偏りがないか、分散がどこから来るかをHTMLにまとめ、論文用のARRIVE 2.0の共変量表まで出力します。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">statistics</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Neuropixels + photometry pipeline</h5>
+                        <p>1回の記録を、SpikeGLXとTDTの生ファイルから、ソーティング済みのユニット、共通の時間軸の上のイベント、波形の指標、細胞種のラベル、LFP、ドーパミンのdF/Fまで処理するパイプライン。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">Neuropixels</span></div><a class="other-link" href="https://github.com/hirokame/Neuropixels_pipeline" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Behavior task control</h5>
+                        <p>行動課題を動かすArduinoとBonsaiのコード。報酬の供給、リック検出、カメラ同期を扱います。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Arduino</span><span class="tag">Bonsai</span></div><a class="other-link" href="https://github.com/hirokame/TaskControl" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Photometry QC</h5>
+                        <p>DoricとTDTのドーパミン・フォトメトリ記録の品質確認スクリプト。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Python</span><span class="tag">photometry</span></div><a class="other-link" href="https://github.com/hirokame/DA_comparison" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">Webアプリとゲーム</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Hatsuan（ハツアン）</h5>
+                        <p>AIとの壁打ちではなく、人同士でアイデアを磨き合う場です。アイデアを出した人は、お返しに他の人のアイデアをレビューします。分野に応じたレビュアーの割り当てや、埋め込みを使って自分で決めた軸の上にアイデアを並べる「アイデアの地図」を実装しました。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">Gemini</span><span class="tag">LINE</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Hatsuan Kids</h5>
+                        <p>ビデオ通話で行う子どものグループの話し合いを進める画面です。名前を出さずにアイデアのカードを書き、他の人の案にのっかる・質問する・反対することができ、話し合いがどう形になったかをふり返ります。保護者への月の報告も作れます。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">education</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Jibun Compass（ジブンコンパス）</h5>
+                        <p>MBTI型の診断を、検証されたモデル（Big FiveとRIASEC）に置き換えた日本向けのキャリア・リスキリング診断です。アンケートとAI面談で行動エピソードを確かめ、向いている職業、資格、半年のロードマップを提案します。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Next.js</span><span class="tag">Claude API</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>One Truth, Two AI Lies</h5>
+                        <p>人間の回答1つと、人間のふりをしたAIの回答2つを見て、どれが本物かを当てるゲームです。たまった投票が「人間らしさ」のデータセットになります。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">game</span><span class="tag">dataset</span><span class="tag">LLM</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">初期のモデルとシミュレーション</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Wheel-runner RL environment</h5>
+                        <p>ステップホイール課題のGym環境。リカレントPPOのエージェントが足場に合わせてステップのタイミングを学習します。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Gym</span><span class="tag">PPO</span></div><a class="other-link" href="https://github.com/hirokame/Gym_Wheelrunner" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Delayed Spiking Attractor Network</h5>
+                        <p>探索行動が神経活動の不安定さから生まれるというアイデアのモデル。どのアトラクタにも落ち着かないときの揺らぎそのものが、探索的な動きを駆動します。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">spiking network</span><span class="tag">exploration</span></div><span class="other-private">非公開リポジトリ</span></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Spiking basal ganglia network</h5>
+                        <p>D1・D2経路を含む、皮質-線条体-淡蒼球外節-黒質網様部-視床ループの積分発火モデル。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">spiking network</span></div><a class="other-link" href="https://github.com/hirokame/SNN" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Backprop with basal ganglia</h5>
+                        <p>誤差逆伝播と大脳基底核の学習信号を組み合わせた初期の試作。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">learning rules</span></div><a class="other-link" href="https://github.com/hirokame/BPBG" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Phase-coupled oscillators</h5>
+                        <p>位相結合振動子のシミュレーション。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">dynamics</span></div><a class="other-link" href="https://github.com/hirokame/Phase_coupling" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></div>
+                    </div>
+                </div>
+            <h4 class="sub-title">コンペ・教育</h4>
+                <div class="others-grid">
+                    <div class="other-card fade-in">
+                        <h5>Medical AI competition</h5>
+                        <p>全国医療AIコンテスト（Kaggle）5位（2021年）。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">Kaggle</span></div></div>
+                    </div>
+                    <div class="other-card fade-in">
+                        <h5>Neuromatch Academy</h5>
+                        <p>深層学習コースのティーチングアシスタント（2021年）。</p>
+                        <div class="other-foot"><div class="tags"><span class="tag">teaching</span></div></div>
+                    </div>
+                </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 Kojiro Hirokane</p>
+        </footer>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
