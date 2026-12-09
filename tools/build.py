@@ -294,7 +294,9 @@ OTHERS = [
 ]
 
 # ---------------- rendering ----------------
-PAGES = ["index.html", "projects.html", "publications.html", "others.html"]
+# The Others page is not published for now; set SHOW_OTHERS = True to bring it back.
+SHOW_OTHERS = False
+PAGES = ["index.html", "projects.html", "publications.html"] + (["others.html"] if SHOW_OTHERS else [])
 
 def esc(s): return html.escape(s, quote=False)
 
@@ -324,7 +326,7 @@ def nav(L, i, pre):
     t = T[L]
     items = "".join(
         f'<a href="{PAGES[k] if k else "./"}" class="nav-link{" active" if k == i else ""}">{t["nav"][k]}</a>'
-        for k in range(4))
+        for k in range(len(PAGES)))
     sw_label, sw_pre = t["switch"]
     sw_href = sw_pre + (PAGES[i] if i else "")
     lang_link = (f'<a href="{sw_href}" class="nav-lang" lang="{"ja" if L == "en" else "en"}">{sw_label}</a>'
@@ -478,12 +480,12 @@ def build():
         pre = "../" if sub else ""
         outdir = os.path.join(ROOT, sub)
         os.makedirs(outdir, exist_ok=True)
-        bodies = [page_home, page_projects, page_pubs, page_others]
+        bodies = [page_home, page_projects, page_pubs, page_others][:len(PAGES)]
         for i, fn in enumerate(bodies):
             doc = head(L, i, pre) + nav(L, i, pre) + '    <div class="content-wrapper">\n' + fn(L, pre) + foot(pre)
             with open(os.path.join(outdir, PAGES[i]), "w", encoding="utf-8") as f:
                 f.write(doc)
-    print(f"built {4 * len(langs)} pages")
+    print(f"built {len(PAGES) * len(langs)} pages")
 
 if __name__ == "__main__":
     build()
