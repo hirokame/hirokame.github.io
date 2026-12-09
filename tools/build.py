@@ -30,21 +30,18 @@ T = {
             "I am a systems neuroscientist and a postdoctoral researcher in Ann Graybiel's lab at the "
             "McGovern Institute for Brain Research, MIT, supported by a JSPS Overseas Research Fellowship. "
             "I trained in physics at Kyoto University and received my Ph.D. from Osaka University. "
-            "My goal is a theory of how the basal ganglia loop computes. I work toward it from three sides: "
-            "Neuropixels and dopamine recordings in behaving mice, circuit models of reinforcement learning, "
-            "and biologically plausible learning rules, and I test candidate models against what experiments "
-            "already rule out. Outside the lab, I build EEG brain-computer interfaces, research software, "
-            "and AI agents that run analyses around the clock."
+            "I study how the basal ganglia learn and organize behavior, from rhythmic motor sequences to the "
+            "striosomal control of dopamine. My work combines recordings in behaving mice with circuit models "
+            "of reinforcement learning and biologically plausible learning rules."
         ),
         "projects_h": "Projects",
-        "projects_lead": "My main research, in three themes: experiments, circuit models, and learning rules and methods.",
-        "status": {"pub": "Published", "ongoing": "Ongoing"},
+        "projects_lead": "My main research, from experiments in behaving mice to circuit models and learning rules.",
+        "status": {"pub": "Published", "prep": "In preparation"},
         "pubs_h": "Publications",
         "pub_sections": ["Peer-reviewed journal articles", "Preprints", "Conference proceedings",
                          "Conference presentations", "Honors &amp; awards"],
         "others_h": "Other Projects",
-        "others_lead": ("Side quests outside my main research: EEG brain-computer interfaces, AI agents and "
-                        "research tools, web apps, and early modeling experiments."),
+        "others_lead": "Side projects outside my main research: research tools, early modeling experiments, competitions and teaching.",
         "private": "private repo",
         "code": "code", "pdf": "pdf", "inprep": "in prep",
     },
@@ -59,19 +56,18 @@ T = {
         "bio": (
             "システム神経科学者。MITマクガバン脳研究所のAnn Graybiel研究室で博士研究員として、"
             "日本学術振興会の海外特別研究員の支援を受けて研究しています。京都大学で物理学を学び、"
-            "大阪大学で博士号を取得しました。目標は、大脳基底核のループがどのように計算しているかの理論を"
-            "つくることです。行動中のマウスでのNeuropixelsとドーパミンの記録、強化学習の回路モデル、"
-            "生物学的にもっともらしい学習則の3つの方向から取り組み、候補となるモデルを既知の実験事実で"
-            "ふるいにかけています。研究の外では、脳波のブレイン・コンピュータ・インターフェース、"
-            "研究用ソフトウェア、解析を24時間回し続けるAIエージェントを作っています。"
+            "大阪大学で博士号を取得しました。大脳基底核がどのように行動を学習し組み立てるのかを、"
+            "リズミックな運動系列からストリオソームによるドーパミン制御まで調べています。"
+            "行動中のマウスでの記録に、強化学習の回路モデルと生物学的にもっともらしい学習則を組み合わせて"
+            "研究しています。"
         ),
         "projects_h": "研究",
-        "projects_lead": "本業の研究を、実験、回路モデル、学習則と解析手法の3つのテーマに分けて紹介します。",
-        "status": {"pub": "論文発表済み", "ongoing": "進行中"},
+        "projects_lead": "行動中のマウスを使った実験から、回路モデルと学習則まで、本業の研究を紹介します。",
+        "status": {"pub": "論文発表済み", "prep": "論文準備中"},
         "pubs_h": "業績",
         "pub_sections": ["査読付き論文", "プレプリント", "会議録（プロシーディングス）", "学会発表", "受賞・助成"],
         "others_h": "その他のプロジェクト",
-        "others_lead": "本業の研究以外のサイドクエスト：脳波のBCI、AIエージェントと研究ツール、Webアプリ、初期のモデルの試作など。",
+        "others_lead": "本業の研究以外のプロジェクト：研究用ツール、初期のモデルの試作、コンペ・教育。",
         "private": "非公開リポジトリ",
         "code": "code", "pdf": "pdf", "inprep": "準備中",
     },
@@ -106,19 +102,10 @@ PROJECTS = [
         "title": {"en": "A dual-reservoir model of continuous dynamics",
                   "ja": "連続的なダイナミクスを生み出すデュアル・リザバーモデル"},
         "body": {
-            "en": ["Two recurrent networks (reservoirs), inspired by the matrix and striosome compartments of the "
-                   "striatum, predict each other's activity. Coupled this way, they generate complex continuous "
-                   "patterns with dynamics similar to those observed in the brain, including the chunk-related "
-                   "activity we recorded in the striatum of mice on the step-wheel.",
-                   "Ongoing: a robotics spin-off uses the dual reservoir as a controller for rhythmic locomotion of "
-                   "a simulated body on the step-wheel in MuJoCo, compared with deep reinforcement learning controllers "
-                   "(PPO, SAC, recurrent PPO) under the same training budget."],
-            "ja": ["線条体のマトリックスとストリオソームに着想を得た2つのリカレントネットワーク（リザバー）が、"
-                   "互いの活動を予測し合うモデルです。この結合によって、脳で観察されるものに近い複雑で連続的な"
-                   "パターンが生まれ、ステップホイール上のマウスの線条体で記録したチャンクに関わる活動も再現します。",
-                   "進行中：ロボティクスへの展開として、このデュアル・リザバーを制御器に使い、MuJoCo上でステップホイールを"
-                   "走る身体のリズミックな歩行を制御しています。同じ学習量で深層強化学習の制御器（PPO、SAC、リカレントPPO）"
-                   "と比較しています。"],
+            "en": ["A reservoir-computing framework in which two interconnected artificial neural network "
+                   "clusters model complex, continuous dynamic patterns."],
+            "ja": ["相互に結合した2つの人工ニューラルネットワークのクラスタで、複雑で連続的な動的パターンを"
+                   "モデル化するリザバー計算の枠組みです。"],
         },
         "cites": [
             ("A dual reservoir computing framework modeling complex continuous dynamic patterns through two "
@@ -154,15 +141,10 @@ PROJECTS = [
             "en": ["A neural network built from horizontally tiled cortico-basal ganglia modules. Architectural "
                    "differences between the pathways compute the temporal-difference error, and the network learns "
                    "maze and control tasks such as CartPole. In an extended version, minimizing the deviation of "
-                   "SNr activity lets one circuit learn multiple contexts.",
-                   "Ongoing: a biophysical NEURON model of SNr neurons tests when this learning rule still works, "
-                   "for example when chloride extrusion by KCC2 is reduced, and what it predicts for massed versus "
-                   "spaced training."],
+                   "SNr activity lets one circuit learn multiple contexts."],
             "ja": ["皮質-大脳基底核のモジュールを横に敷き詰めたニューラルネットワークです。経路間の構造の違いが"
                    "TD誤差を計算し、迷路課題やCartPoleなどの制御課題を学習します。拡張版では、黒質網様部（SNr）の"
-                   "活動のずれを最小化することで、1つの回路が複数の文脈を学習できることを示しました。",
-                   "進行中：黒質網様部ニューロンのNEURON生物物理モデルで、この学習則がどんな条件で働き続けるか"
-                   "（たとえばKCC2による塩化物の汲み出しが低下したとき）と、集中学習と分散学習で何が予測されるかを調べています。"],
+                   "活動のずれを最小化することで、1つの回路が複数の文脈を学習できることを示しました。"],
         },
         "cites": [
             ("Horizontally tiled network of cortico-basal ganglia-like modules performs reinforcement learning",
@@ -181,16 +163,12 @@ PROJECTS = [
                    "brain is unlikely to have. We showed that predictive coding does not need this: even with a fixed "
                    "random feedback pathway, the inference loop turns the feedforward weights toward its transpose, and "
                    "the network learns as well as one with exact symmetry. The same mechanism lets two networks share "
-                   "circuits and learn at the same time.",
-                   "Ongoing: what can be learned with local learning rules alone, on hardware that cannot read "
-                   "its own forward weights."],
+                   "circuits and learn at the same time."],
             "ja": ["誤差逆伝播法は、フィードバックの重みがフィードフォワードの重みの正確な転置であることを必要としますが、"
                    "脳がそれを満たすとは考えにくいです。予測符号化ではこれが不要であることを示しました。"
                    "フィードバック経路が固定のランダム行列でも、推論のループがフィードフォワードの重みをその転置へと揃え、"
                    "完全に対称なネットワークと同等に学習します。同じ仕組みで、2つのネットワークが回路を共有しながら"
-                   "同時に学習できます。",
-                   "進行中：順方向の重みを読み出せないハードウェアの上で、局所的な学習則だけで何が学習できるかを"
-                   "調べています。"],
+                   "同時に学習できます。"],
         },
         "cites": [
             ("Loop Alignment: Self-organized weight transpose in predictive coding through independent Hebbian plasticity",
@@ -202,97 +180,16 @@ PROJECTS = [
 
 
 for _p, _k, _st in zip(PROJECTS, ["stepwheel", "reservoir", "striosome", "tilenet", "loopalign"],
-                       ["pub", "ongoing", "pub", "pub", "pub"]):
+                       ["pub", "prep", "pub", "pub", "pub"]):
     _p["key"], _p["status"] = _k, _st
-
-PROJECTS += [
-    {
-        "key": "recordings", "status": "ongoing", "img": None,
-        "title": {"en": "Striatal populations and dopamine during free behavior",
-                  "ja": "自由行動中の線条体の神経集団とドーパミン"},
-        "body": {
-            "en": ["Simultaneous Neuropixels 2.0 and dopamine-sensor (GRAB-DA) recordings in the striatum of "
-                   "freely moving mice, with pose tracking and behavioral syllables (keypoint-MoSeq) on the same "
-                   "clock. Two paradigms: a four-corner task in which mice collect water clockwise or "
-                   "counterclockwise and the rewarded direction switches without warning, and open-field "
-                   "behavior. I analyze them with latent dynamical models to ask how striatal populations and "
-                   "dopamine track action sequences, strategy and context."],
-            "ja": ["自由に動くマウスの線条体から、Neuropixels 2.0とドーパミンセンサー（GRAB-DA）を同時に記録し、"
-                   "姿勢推定と行動シラブル（keypoint-MoSeq）と同じ時間軸で揃えています。課題は2つです。"
-                   "四隅の給水口を時計回りか反時計回りに回って水を得る課題（報酬の方向は予告なく切り替わる）と、"
-                   "オープンフィールドでの自由行動です。潜在力学モデルを使い、線条体の神経集団とドーパミンが"
-                   "行動の系列、戦略、文脈をどう追っているかを調べています。"],
-        },
-        "cites": [("Neuropixels + photometry preprocessing pipeline", None, None, None,
-                   [("code", GH + "Neuropixels_pipeline")])],
-    },
-    {
-        "key": "elimination", "status": "ongoing", "img": None,
-        "title": {"en": "Toward a theory of the basal ganglia loop, by model elimination",
-                  "ja": "モデル排除による大脳基底核ループの理論づくり"},
-        "body": {
-            "en": ["Above the individual projects sits one question: what does the basal ganglia loop compute? "
-                   "I collect candidate models, confront each with experimental facts it must explain, discard "
-                   "the ones the facts rule out, and design experiments that would separate the survivors. The "
-                   "work runs in a shared workspace where I and several AI agents read and edit the same "
-                   "documents. Biophysical NEURON models feed into it, for example one comparing how bursts in "
-                   "striosomal and matrix neurons reach dopamine neurons."],
-            "ja": ["個々のプロジェクトの上に、大脳基底核のループは何を計算しているのか、という1つの問いがあります。"
-                   "候補となるモデルを集め、説明できなければならない実験事実と突き合わせ、事実と矛盾するものを"
-                   "退け、残ったモデルを見分ける実験を設計します。私と複数のAIエージェントが同じ文書を読み書きする"
-                   "共有の作業場で進めています。NEURONの生物物理モデルもここにつながっています。たとえば、"
-                   "ストリオソームとマトリックスのニューロンのバーストがドーパミンニューロンにどう届くかを"
-                   "比べるモデルです。"],
-        },
-        "cites": [],
-    },
-    {
-        "key": "oscseq", "status": "ongoing", "img": None,
-        "title": {"en": "oscseq: finding spike sequences multiplexed by oscillation phase",
-                  "ja": "oscseq：振動の位相で多重化されたスパイク系列を見つける"},
-        "body": {
-            "en": ["A method for unsupervised discovery of spike sequences that are organized by the phase of an "
-                   "ongoing oscillation. Standard seqNMF cannot tell the same sequence at the peak of an LFP "
-                   "oscillation from the trough. oscseq gives each spike a non-negative encoding of its phase, "
-                   "like the positional encoding of a transformer, so that ordinary seqNMF can separate cell "
-                   "assemblies made of exactly the same neurons. Planned as an open-source Python package."],
-            "ja": ["進行中の脳の振動の位相によって組み立てられたスパイクの系列を、教師なしで見つける手法です。"
-                   "標準的なseqNMFは、同じ系列が局所電場電位（LFP）の振動の山で起きたのか谷で起きたのかを"
-                   "区別できません。oscseqは、トランスフォーマーの位置エンコーディングのように、各スパイクに"
-                   "位相の非負の符号を与えることで、まったく同じニューロンからなる細胞集成体を通常のseqNMFで"
-                   "分けられるようにします。オープンソースのPythonパッケージとして公開する予定です。"],
-        },
-        "cites": [],
-    },
-    {
-        "key": "nic", "status": "ongoing", "img": None,
-        "title": {"en": "Neuron Identity Conditioning for a brain-wide neural foundation model",
-                  "ja": "脳全体の神経基盤モデルのための「ニューロン同一性条件づけ」"},
-        "body": {
-            "en": ["A submission to the IBL BrainWideBench, a public benchmark for pretraining on Neuropixels "
-                   "recordings from hundreds of mice and transferring to new animals. Current models cannot "
-                   "represent neurons from an unseen animal without per-session calibration, and models that "
-                   "decode behavior well fail at telling brain regions apart. NIC conditions the model on each "
-                   "neuron's identity to address both."],
-            "ja": ["数百匹のマウスのNeuropixels記録で事前学習し、未知の個体へ転移させる公開ベンチマーク"
-                   "「IBL BrainWideBench」への提出モデルです。既存のモデルは、未知の個体のニューロンをセッション"
-                   "ごとの較正なしには表現できず、行動の解読が得意なモデルは脳領域の識別に失敗します。NICは"
-                   "ニューロンの同一性でモデルを条件づけることで、この両方に取り組みます。"],
-        },
-        "cites": [],
-    },
-]
 
 THEMES = [
     {"title": {"en": "Experiments: the basal ganglia in behaving mice",
                "ja": "実験：行動中のマウスの大脳基底核"},
-     "keys": ["stepwheel", "striosome", "recordings"]},
-    {"title": {"en": "Models: from circuits to a theory of the basal ganglia loop",
-               "ja": "モデル：回路から大脳基底核ループの理論へ"},
-     "keys": ["tilenet", "reservoir", "elimination"]},
-    {"title": {"en": "Learning rules and methods",
-               "ja": "学習則と解析手法"},
-     "keys": ["loopalign", "oscseq", "nic"]},
+     "keys": ["stepwheel", "striosome"]},
+    {"title": {"en": "Models and learning rules",
+               "ja": "モデルと学習則"},
+     "keys": ["tilenet", "reservoir", "loopalign"]},
 ]
 
 # ---------------- Publications ----------------
@@ -359,54 +256,7 @@ AWARDS = {
 
 # ---------------- Others (side quests) ----------------
 OTHERS = [
-    {"cat": {"en": "EEG and brain-computer interfaces", "ja": "脳波とブレイン・コンピュータ・インターフェース"}, "items": [
-        {"name": "Brain Gym", "url": None, "tags": ["OpenBCI", "EEG", "neurofeedback"],
-         "en": "A personal EEG app on a 4-channel OpenBCI board: calibration, assessment, a brain-type profile, "
-               "neurofeedback training and progress tracking. Experiments built on it include a brain warm-up for "
-               "gamers with a sham control, an AI chat scored by error-related potentials, and a mindfulness bell "
-               "that rings when attention drifts.",
-         "ja": "4チャネルのOpenBCIで動かす個人用の脳波アプリです。較正、評価、脳タイプのプロファイル、"
-               "ニューロフィードバック訓練、進捗の記録までを備えています。その上で、ゲーマー向けの脳のウォームアップ"
-               "（シャム対照つき）、エラー関連電位で採点するAIチャット、注意がそれたら鳴るマインドフルネスの鐘"
-               "といった実験を作りました。"},
-        {"name": "Language fluency meter", "url": None, "tags": ["EEG", "N400", "language learning"],
-         "en": "A prototype that reads from EEG whether the brain automatically retrieves the meaning of a spoken "
-               "English word, using the N400 response in a translation-priming task. The aim is to show newly "
-               "learned words moving from unknown to known over days of study.",
-         "ja": "音声で聞いた英単語の意味を脳が自動的に取り出せているかを、翻訳プライミング課題でのN400という"
-               "脳波の反応から読み取るプロトタイプです。新しく覚えた単語が、数日の学習で「知らない」から"
-               "「分かる」に変わっていく様子を見せることを目指しています。"},
-        {"name": "Visual prosthesis, in silico", "url": None, "tags": ["BCI", "NEURON", "FEM"],
-         "en": "An end-to-end simulation of a cortical visual prosthesis: electric fields from microelectrodes, "
-               "multicompartment neuron models, population recruitment, phosphene rendering, image-encoding "
-               "strategies and simulated letter acuity. It turns biophysics into engineering requirements such as "
-               "charge per phase, channel count and eye-tracker latency.",
-         "ja": "大脳皮質への視覚プロテーゼを端から端までシミュレーションするパイプラインです。微小電極がつくる電場、"
-               "多コンパートメントのニューロンモデル、集団の動員、フォスフェンの描画、画像の符号化方式、文字の視力"
-               "までをつなぎ、1相あたりの電荷、チャネル数、視線計測の遅延といった設計要件を導きます。"},
-    ]},
-    {"cat": {"en": "AI agents and research tools", "ja": "AIエージェントと研究ツール"}, "items": [
-        {"name": "Autonomous scientist", "url": None, "tags": ["Claude Code", "multi-agent", "GPU cluster"],
-         "en": "A team of agents that runs the research loop around the clock on three lab GPU machines: from a "
-               "question, it drafts hypotheses, reads papers, analyzes data and reports. Raw data is read-only, "
-               "plans are pre-registered, every test is logged to control multiple comparisons, and every claim "
-               "links to its run, data and source. The same agents work on the model-elimination theory workspace.",
-         "ja": "研究室の3台のGPUマシン上で、研究のループを24時間回すエージェント群です。疑問を投げると、仮説の立案、"
-               "文献調査、データ解析、報告までを行います。生データは読み取り専用、検証計画は事前登録、すべての検定を"
-               "台帳に記録して多重比較を管理し、すべての主張を実行記録・データ・出典に辿れるようにしています。"
-               "同じエージェントが、モデル排除の理論づくりの作業場でも働いています。"},
-        {"name": "Self-improving local LLM", "url": None, "tags": ["fine-tuning", "LoRA", "Ollama"],
-         "en": "An automated fine-tuning loop for a small local model: train, evaluate on held-out data, promote or "
-               "roll back, and ask a larger model to suggest new training examples. Runs nightly.",
-         "ja": "小さなローカルLLMを自動で改善するループです。学習、検証データでの評価、採用か巻き戻し、"
-               "大きなモデルによる追加データの提案を、毎晩自動で回します。"},
-        {"name": "MiceType", "url": None, "tags": ["Python", "statistics"],
-         "en": "Audits mouse datasets for \"silent\" variables such as substrain, age, sex, cohort, rig and "
-               "experimenter. One command writes an HTML report: whether adjustment changes the conclusions, "
-               "whether the design is balanced, where the variance comes from, and an ARRIVE 2.0 covariate table.",
-         "ja": "系統・週齢・性別・コホート・装置・実験者といった「見えない変数」をマウスのデータから監査するツールです。"
-               "コマンド1つで、補正すると結論が変わるか、実験計画に偏りがないか、分散がどこから来るかをHTMLにまとめ、"
-               "論文用のARRIVE 2.0の共変量表まで出力します。"},
+    {"cat": {"en": "Research tools", "ja": "研究用ツール"}, "items": [
         {"name": "Neuropixels + photometry pipeline", "url": GH + "Neuropixels_pipeline", "tags": ["Python", "Neuropixels"],
          "en": "Takes one session from raw SpikeGLX and TDT files to sorted and curated units, events on one clock, "
                "waveform metrics, cell-type labels, LFP and dopamine dF/F.",
@@ -419,42 +269,10 @@ OTHERS = [
          "en": "Quick quality-control scripts for Doric and TDT dopamine photometry recordings.",
          "ja": "DoricとTDTのドーパミン・フォトメトリ記録の品質確認スクリプト。"},
     ]},
-    {"cat": {"en": "Web apps and games", "ja": "Webアプリとゲーム"}, "items": [
-        {"name": "Hatsuan（ハツアン）", "url": None, "tags": ["Next.js", "Supabase", "pgvector", "Gemini", "LINE"],
-         "en": "A place where people refine ideas with other people instead of only with AI: you post an idea and, "
-               "in return, review someone else's. Reviewers are matched by field, and an idea map places ideas on "
-               "axes you define, using text embeddings.",
-         "ja": "AIとの壁打ちではなく、人同士でアイデアを磨き合う場です。アイデアを出した人は、お返しに他の人のアイデアを"
-               "レビューします。分野に応じたレビュアーの割り当てや、埋め込みを使って自分で決めた軸の上にアイデアを"
-               "並べる「アイデアの地図」を実装しました。"},
-        {"name": "Hatsuan Kids", "url": None, "tags": ["Next.js", "education"],
-         "en": "A facilitation screen for children's group discussions held over video calls: anonymous idea cards, "
-               "building on, questioning and objecting to others' ideas, and a reflection that shows how the "
-               "discussion took shape, with monthly reports to parents.",
-         "ja": "ビデオ通話で行う子どものグループの話し合いを進める画面です。名前を出さずにアイデアのカードを書き、"
-               "他の人の案にのっかる・質問する・反対することができ、話し合いがどう形になったかをふり返ります。"
-               "保護者への月の報告も作れます。"},
-        {"name": "Jibun Compass（ジブンコンパス）", "url": None, "tags": ["Next.js", "Claude API"],
-         "en": "A career and reskilling guide for Japan that replaces MBTI-style typing with validated models: a Big "
-               "Five and RIASEC questionnaire plus an AI interview that checks answers against real episodes, then "
-               "suggests jobs, qualifications and a six-month roadmap.",
-         "ja": "MBTI型の診断を、検証されたモデル（Big FiveとRIASEC）に置き換えた日本向けのキャリア・リスキリング診断です。"
-               "アンケートとAI面談で行動エピソードを確かめ、向いている職業、資格、半年のロードマップを提案します。"},
-        {"name": "One Truth, Two AI Lies", "url": None, "tags": ["game", "dataset", "LLM"],
-         "en": "A game where players see one human answer and two answers written by AI pretending to be human, and "
-               "guess which is real. The votes become a dataset of what makes an answer sound human.",
-         "ja": "人間の回答1つと、人間のふりをしたAIの回答2つを見て、どれが本物かを当てるゲームです。"
-               "たまった投票が「人間らしさ」のデータセットになります。"},
-    ]},
     {"cat": {"en": "Early models and simulations", "ja": "初期のモデルとシミュレーション"}, "items": [
         {"name": "Wheel-runner RL environment", "url": GH + "Gym_Wheelrunner", "tags": ["Gym", "PPO"],
          "en": "A Gym environment of the step-wheel task, where an agent with recurrent PPO learns to time its steps on pegs.",
          "ja": "ステップホイール課題のGym環境。リカレントPPOのエージェントが足場に合わせてステップのタイミングを学習します。"},
-        {"name": "Delayed Spiking Attractor Network", "url": None, "tags": ["spiking network", "exploration"],
-         "en": "An idea model in which exploration emerges from neural instability: when no attractor wins, the "
-               "restless network activity itself drives exploratory movements.",
-         "ja": "探索行動が神経活動の不安定さから生まれるというアイデアのモデル。どのアトラクタにも落ち着かないときの"
-               "揺らぎそのものが、探索的な動きを駆動します。"},
         {"name": "Spiking basal ganglia network", "url": GH + "SNN", "tags": ["spiking network"],
          "en": "An integrate-and-fire model of the cortex–striatum–GPe–SNr–thalamus loop with D1 and D2 pathways.",
          "ja": "D1・D2経路を含む、皮質-線条体-淡蒼球外節-黒質網様部-視床ループの積分発火モデル。"},
